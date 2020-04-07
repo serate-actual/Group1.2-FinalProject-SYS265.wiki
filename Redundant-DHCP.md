@@ -23,3 +23,7 @@
   - `wget https://github.com/SirSertile/Group1.2-FinalProject-SYS265/raw/master/autojoin.sh`
   - `wget -O autojoin.sh tiny.cc/djg11`
   - The tiny.cc link may have changed. 
+  - The script accepts two flags `-d` and `-u`
+     * `-d` specifies the domain
+     * `-u` specifies the domain admin user
+* Install putty on mgmt1
