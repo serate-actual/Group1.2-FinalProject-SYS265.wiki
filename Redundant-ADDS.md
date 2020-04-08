@@ -62,6 +62,6 @@ DNS Server Tools
 
 Then we install on MGMT01 the Remmote server administration tools.
 
-After all this we set up a domain user and a domain ADmin account so we could then log into the wks when we joined them to the domain via there settings workgroup/domain join feature. 
+After all this we set up a domain user and a domain Admin account in Users and Computers so we could then log into the wks when we joined them to the domain via there settings workgroup/domain join feature. 
 
 
