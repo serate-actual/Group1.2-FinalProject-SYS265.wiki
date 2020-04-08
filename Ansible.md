@@ -1,0 +1,31 @@
+# Inital Setup
+* Create one ubuntu box
+* Pull down the [netplan.yaml](https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/netplan.yaml) file and add it to the /etc/netplan file and name it 50-cloud-init.yaml
+  - `wget -O 50-cloud-init.yaml https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/netplan.yaml`
+  - `wget -O 50-cloud-init.yaml tiny.cc/npg11`
+  - Make sure to make a backup of the default 50-cloud-init.yaml
+* Apply the netplan settings
+  - `sudo netplan generate`
+  - `sudo netplan apply`
+* Set the hostname
+  - `sudo hostname mgmt2`
+* Update the packages 
+  - `sudo apt-get update`
+## Preparing for SSH Capabilities
+* Install putty on mgmt1
+* Enable and run sshd
+  - `systemctl enable sshd`
+  - `systemctl start sshd`
+* Open firewall ports for sshd
+  - `sudo ufw allow ssh`
+## Domain Join
+* Pull down [this script](https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/autojoinub.sh) and run it
+  - `wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/autojoinub.sh`
+  - `wget -O autojoin.sh tiny.cc/dug11`
+  - The tiny.cc link may have changed. 
+  - The script accepts two flags `-d` and `-u`
+     * `-d` specifies the domain
+     * `-u` specifies the domain admin user
+* What this script does:
+  - Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd
+  - Uses the realm join command to join a domain 
