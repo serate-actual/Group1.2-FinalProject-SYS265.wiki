@@ -1,3 +1,4 @@
+Task 1:Mike Verdi
 # Starting Setup
 * Load up 2 AD Windows Server 2019 core boxes
 * 1 Windows Server 2019 Gui Box
