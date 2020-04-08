@@ -1,6 +1,7 @@
 # Summary
 Group 1.2
-## Build Instructions 
+## Build Instructions
+* [[Redundant ADDS]] 
 * [[Ansible]]
 * [[Redundant DHCP]]
 ## Test Instructions 
