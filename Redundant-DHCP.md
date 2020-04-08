@@ -30,8 +30,7 @@
      * `-d` specifies the domain
      * `-u` specifies the domain admin user
 * What this script does:
-  - Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd, sssd-tools, libnss-sss, libpam-sss, adcli, packagekit
-if [ ! $groupname ]; then
+  - Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd
   - Uses the realm join command to join a domain 
 ## Adding DHCP capabilities
 * Pull down [this script](https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/dhcp/dhcp.sh)
