@@ -38,23 +38,15 @@ DNS ALT: 10.0.5.6
 * DC02 Primary DNS: 10.0.5.5
 * DC02 Alternate DNS: 10.0.5.6
 
-Go into MGMT01 add DNS Management tools to MGMT01 and install.
+Add DNS Management tools to MGMT01 and install.
 
-Then Go and add DC01 and DC02 in the server finder to add to the mgmt box. 
-
-Make the Domain on DC01 using the commands:
-
-**Powershell**
-
-**Add-WindowsFeature AD-Domain-Services(Installs ADDS)**
-
-**Install-ADDSForest -DomainName group11.local -InstallDNS**
-
-**Go through the options and run this through **
-
-**This sets DC01 as the Domain Controller**
-
-Add DNS Management tools to MGMT01.
+Add DC01 and DC02 in the server finder to add to the mgmt box. 
+*Make the Domain on DC01 using the commands:
+  - `Add-WindowsFeature AD-Domain-Services(Installs ADDS)`
+  - `Install-ADDSForest -DomainName group11.local -InstallDNS`
+  - Go through the options and run this through
+  - This sets DC01 as the Domain Controller
+* Add DNS Management tools to MGMT01.
  
 MGMT01 Set DC02 as a Domain Controller:  
 In this we would go to the server finder and click on add roles and features then add DNS Server Role.
