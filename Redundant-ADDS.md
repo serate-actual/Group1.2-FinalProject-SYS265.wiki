@@ -34,11 +34,19 @@ Task 1:Mike Verdi
   - Go through the options and run this through
   - This sets DC01 as the Domain Controller
 * Add DNS Management tools to MGMT01.
+* Install the Remote Server Administration Tools feature on MGMT01.
  
 ## MGMT01 Set DC02 as a Domain Controller:  
 * In this we would go to the server finder and click on add roles and features then add DNS Server Role.
 DNS Server Tools
-* Install the Remote Server Administration Tools feature on MGMT01.
+* Install Active Directory Domain Services on dc2
+* Then in the window it allows you to promote the server to a domain controller
+* ADD it to an existing domain
+* Add the DNS and Global Catalog Services
+* Type in DSRM Password
+* Finish Install wizard with defaults and then Reboot
+* Complete 
+# Wrap UP
 * Set up two domain users with a password. 
 * Right click on one user and select Add to Group. 
 * Add it to the Domain Admins group.
