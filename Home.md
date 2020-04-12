@@ -1,5 +1,8 @@
 # Summary
 Group 1.2
+## Milestone Videos
+[[Milestone 1]]
+
 ## Build Instructions
 * [[Redundant ADDS]] - 1
 * [[Ansible]]
