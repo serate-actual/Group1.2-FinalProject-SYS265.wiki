@@ -8,4 +8,4 @@ Group 1.2
 * [[Ansible]]
 
 ## Milestones
-[[RVTM - Milestone 1]]
+* [[RVTM - Milestone 1]]
