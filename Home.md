@@ -10,4 +10,4 @@ Group 1.2
 ## Milestones
 * Milestone 1
   - [[RVTM - Milestone 1]]
-  - [[Video - Milestone 1]]
+  - [Video - Milestone 1](https://drive.google.com/open?id=1A6YJr7FQSKKSQoNql8VG-UrEYmyyEVWZ&usp=gmail)
