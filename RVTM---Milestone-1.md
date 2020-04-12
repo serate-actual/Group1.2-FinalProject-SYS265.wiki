@@ -6,6 +6,6 @@
 
 | Requirement/POC  |Test   |Expected Results   |Actual Results   |Pass/fail   |
 |---|---|---|---|---|
-| 5/Lucas Kaine  | Using Powershelll, I will list out all domain joined computers sorted by operating system  | All windows machines are listed as well as both DHCP machines and Util  |  [Picture](https://user-images.githubusercontent.com/54637271/79075901-a6f89f80-7cc3-11ea-9552-8bf5574c9c47.png) | Pass  |
+| 5/Lucas Kaine  | Using Powershelll, I will list out all domain joined computers sorted by operating system  | All windows machines are listed as well as both DHCP machines and Util  |  [Expected](https://user-images.githubusercontent.com/54637271/79075901-a6f89f80-7cc3-11ea-9552-8bf5574c9c47.png) | Pass  |
 |   |   |   |   |   |
 |   |   |   |   |   |
