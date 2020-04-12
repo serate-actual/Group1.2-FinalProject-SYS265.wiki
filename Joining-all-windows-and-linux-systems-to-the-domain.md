@@ -17,3 +17,16 @@ Our domain name: **group11.local**
     * IP: 10.0.5.40
     * Primary DNS: 10.0.5.5
     * Alternate DNS: 10.0.5.6
+
+# Join Windows Machine to Domain Using Powershell (DFS1 and DFS2)
+Type "sconfig" and press enter
+Press 1
+Type "d" and press enter
+Enter the domain you want to join and a authorized user
+Reboot
+
+# Join Linux Machine to Domain using Samba (Util)
+
+Use script found here
+
+
