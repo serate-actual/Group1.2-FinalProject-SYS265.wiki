@@ -7,6 +7,6 @@ Group 1.2
 * [[Redundant ADDS]] - 1
 * [[Ansible]]
 * [[Redundant DHCP]] - 2
-* [[Joining Util, DFS1, and DFS2 to Domain]] - 5
+* [[Joining Util, DFS1, and DFS2 to Domain]] - 1
 ## Test Instructions 
 [[RVTM - Milestone 1]]
