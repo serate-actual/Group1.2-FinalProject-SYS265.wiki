@@ -1,9 +1,9 @@
 # Summary
 Group 1.2
 ## Build Instructions
-* [[Redundant ADDS - 1]] 
+* [[Redundant ADDS]] - 1
 * [[Ansible]]
-* [[Redundant DHCP - 2]]
-* [[Joining Util, DFS1, and DFS2 to Domain - 5]]
+* [[Redundant DHCP]] - 2
+* [[Joining Util, DFS1, and DFS2 to Domain]] - 5
 ## Test Instructions 
 [[RVTM]]
