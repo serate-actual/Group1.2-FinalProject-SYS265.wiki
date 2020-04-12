@@ -25,7 +25,7 @@ Press 1
 
 Type "d" and press enter
 
-Enter the domain you want to join and a authorized user
+Enter the domain you want to join and an authorized user
 
 Reboot
 
