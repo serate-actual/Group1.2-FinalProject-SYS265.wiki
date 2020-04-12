@@ -30,11 +30,26 @@
   - Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd, sssd-tools, libnss-sss, libpam-sss, adcli, packagekit
   - Uses the realm join command to join a domain 
 ## Installing Ansible
+* Create a local user named deployer with sudo privileges
+* Log in as them and do all your ansible work with this account
 * Install the Ansible install script 
   - `wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/ansible.sh`
   - `wget -O tiny.cc/ansib`
   - Run this script as a domain administrator
   - This script comes with certain options 
     * `-i` Installs Ansible repositories and creates a key. Run this first on the Ansible controller
+       - Make sure you do NOT specify a password for the ssh key
     * `-s <hostname>` SSHs in to the targeted box and sends over the authorized ssh key. It sets the default password for deployer to password.
-    * Add the 
+* Use the `-s` flag to add each of your linux boxes. 
+### Installing [ansible-pfsense/pfsensible.core](https://github.com/opoplawski/ansible-pfsense)
+* Install ansible-pfsense
+  - `ansible-galaxy collection install pfsensible.core`
+### Create a inventory.txt 
+* Use this format
+```
+[group_name]
+  hostname
+  1.2.3.4
+```
+* Test this by pinging 
+
