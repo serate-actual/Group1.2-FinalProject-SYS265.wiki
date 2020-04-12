@@ -45,8 +45,7 @@ DNS Server Tools
 * Add the DNS and Global Catalog Services
 * Type in DSRM Password
 * Finish Install wizard with defaults and then Reboot
-* Complete 
-# Wrap UP
+# Wrap up
 * Set up two domain users with a password. 
 * Right click on one user and select Add to Group. 
 * Add it to the Domain Admins group.
