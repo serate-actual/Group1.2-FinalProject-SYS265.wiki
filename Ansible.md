@@ -51,5 +51,7 @@
   hostname
   1.2.3.4
 ```
-* Test this by pinging 
+* Test this by pinging
+  - `ansible -i <path to inventory.txt> -m ping all`
+
 
