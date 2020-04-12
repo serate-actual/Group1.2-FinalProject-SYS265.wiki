@@ -1,7 +1,5 @@
 # Summary
 Group 1.2
-## Milestone Videos
-[[Milestone 1]]
 
 ## Build Instructions
 * [[Redundant ADDS]] - 1
@@ -9,5 +7,5 @@ Group 1.2
 * [[Redundant DHCP]] - 2
 * [[Ansible]]
 
-## Test Instructions 
+## Milestones
 [[RVTM - Milestone 1]]
