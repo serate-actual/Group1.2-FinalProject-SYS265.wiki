@@ -6,4 +6,4 @@ Group 1.2
 * [[Redundant DHCP]] - 2
 * [[Joining Util, DFS1, and DFS2 to Domain]] - 5
 ## Test Instructions 
-[[RVTM]]
+[[RVTM - 5]]
