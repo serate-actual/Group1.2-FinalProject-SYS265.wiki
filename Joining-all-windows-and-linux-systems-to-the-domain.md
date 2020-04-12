@@ -27,6 +27,5 @@ Reboot
 
 # Join Linux Machine to Domain using Samba (Util)
 
-Use script found here
-
+Use script found [here](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/autojoin.sh)
 
