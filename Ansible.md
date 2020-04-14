@@ -29,6 +29,15 @@
 * What this script does:
   - Installs samba, samba-common, realmd, oddjob, oddjob-mkdhomedir, sssd, sssd-tools, libnss-sss, libpam-sss, adcli, packagekit
   - Uses the realm join command to join a domain 
+## Setting up PFsense for Ansible
+* Using the web interface to configure the firewall, go to System > Advanced
+  - Enable SSH and select use public key
+* Add a deployer user
+  - Go to System > User Manager > Add User
+  - Make sure the admins group is in the member of box.
+  - Copy the raw text in the id_rsa.pub file and paste it in the authorized SSH keys box.
+    * `cat .ssh/id_rsa.pub`
+* Check the functionality by trying to ssh from the deployer account on the ansible controller.
 ## Installing Ansible
 * Create a local user named deployer with sudo privileges
 * Log in as them and do all your ansible work with this account
