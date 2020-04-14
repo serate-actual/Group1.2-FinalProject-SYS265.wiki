@@ -60,7 +60,19 @@
   hostname
   1.2.3.4
 ```
+* Create multiple sections for your util host, firewall, dhcp boxes, and any other 
 * Test this by pinging
   - `ansible -i <path to inventory.txt> -m ping all`
-
-
+### Setting up Ansible to deploy nginx
+* Install the nginx role
+  - `ansible-galaxy install geerlingguy.nginx -p roles/`
+* Download the [playbook](https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/nginx.yaml)
+  - `wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/nginx.yaml`
+  - `wget -O nginx.yaml tiny.cc/nxg11`
+  - If your host is not named util, change the hosts line to reflect the correct hostname 
+  - This playbook installs nginx on the util host
+* Run the playbook
+  - This assumes you are in the ansible directory 
+  - `ansible-playbook -i roles/inventory.txt roles/nginx.yaml`
+  - If not, make sure -i points to your inventory file, and the other file is your playbook
+* Check to see if the util box is running a webserver. 
