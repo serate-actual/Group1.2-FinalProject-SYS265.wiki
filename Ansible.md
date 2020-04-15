@@ -90,3 +90,10 @@ ansible_user=<username> ansible_password=<password> ansible_connection=winrm ans
 * Check the connection with this command on your ansible controller 
   - `ansible -m win_ping -i roles/inventory.txt dc`
   - We use `win_ping` because it is designed to work with Windows.
+#### Troubleshooting 
+* msg: failed to connect to the host via ssh: ssh: connect to host <hostname> port 22: Connection timed out
+  - Fix: Add the group variables to your inventory.txt
+* module_stderr: Exception calling Create with 1 argument . . . 
+  - Use win_ping instead of ping
+### Running the big playbook 
+* 
