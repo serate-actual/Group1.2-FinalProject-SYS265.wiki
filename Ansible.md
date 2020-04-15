@@ -77,8 +77,16 @@
   - If not, make sure -i points to your inventory file, and the other file is your playbook
 * Check to see if the util box is running a webserver. 
 ### Setting up DC1 and DC2 to be controlled by Ansible
+* Create a group called DC to your ansible inventory.txt 
+* Add this to the end of the line. These variables store login credentials and other important things
+```
+ansible_user=<username> ansible_password=<password> ansible_connection=winrm ansible_port=5986 ansible_winrm_server_cert_validation=ignore
+```
 * Download [this script](https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1) onto your domain controllers and run it
   - `Invoke-WebRequest -OutFile ansible.ps1 https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1`
-* Open Powershell and unblock the script and run it
+* Open Powershell on your Domain Controllers and unblock the script and run it
   - `Unblock-File ansible.ps1` 
   - `.\ansible.ps1`
+* Check the connection with this command on your ansible controller 
+  - `ansible -m win_ping -i roles/inventory.txt dc`
+  - We use `win_ping` because it is designed to work with Windows.
