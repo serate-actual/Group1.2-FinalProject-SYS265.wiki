@@ -100,7 +100,8 @@ ansible_user=<username> ansible_password=<password> ansible_connection=winrm ans
   - `wget https://raw.githubusercontent.com/SirSertile/Group1.2-FinalProject-SYS265/master/ansible/linux.yaml`
   - `wget -O linux.yaml tiny.cc/lng11`
 * Run the playbook on all the hosts
-  - `ansible-playbook -i inventory.txt roles/linux.yaml
+  - `ansible-playbook -i inventory.txt roles/linux.yaml`
+  - Run it with the -C option first to dry-run it and tweak settings as desired. 
 * What does this playbook do?
   - Split into 3 main sections
     * **Installing apt package**
