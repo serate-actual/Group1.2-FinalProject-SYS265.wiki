@@ -76,3 +76,9 @@
   - `ansible-playbook -i roles/inventory.txt roles/nginx.yaml`
   - If not, make sure -i points to your inventory file, and the other file is your playbook
 * Check to see if the util box is running a webserver. 
+### Setting up DC1 and DC2 to be controlled by Ansible
+* Download [this script](https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1) onto your domain controllers and run it
+  - `Invoke-WebRequest -OutFile ansible.ps1 https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1`
+* Open Powershell and unblock the script and run it
+  - `Unblock-File ansible.ps1` 
+  - `.\ansible.ps1`
