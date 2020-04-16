@@ -5,9 +5,12 @@ Group 1.2
 * [[Redundant ADDS]] - 1
 * [[Joining Util, DFS1, and DFS2 to Domain]] - 1
 * [[Redundant DHCP]] - 2
-* [[Ansible]]
+* [[Ansible]] - 3, 4, 
 
 ## Milestones
 * Milestone 1
   - [[RVTM - Milestone 1]]
-  - [Video - Milestone 1](https://drive.google.com/open?id=1A6YJr7FQSKKSQoNql8VG-UrEYmyyEVWZ&usp=gmail)
+  - [Video - Milestone 1](https://drive.google.com/open?id=1A6YJr7FQSKKSQoNql8VG-UrEYmyyEVWZ&usp=gmail)'
+* Milestone 2
+  - [[RVTM - Milestone 2]]
+  - [Video - Milestone 2]
