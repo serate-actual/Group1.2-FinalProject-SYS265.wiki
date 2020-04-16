@@ -42,3 +42,31 @@
      * `-s` specifies the slave dhcp server
 * This installs dhcp, enables and starts the dhcpd service
 * This also opens port 647/tcp and for the dhcp protocol, and then reload the firewall.
+* -m uses the default [dhcp config file](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/raw/master/dhcp/dhcpd.conf)
+  - There are several entries that are new.
+```
+    pool { 
+    	failover peer "failover-dhcp";
+    	range 10.0.5.100 10.0.5.150;
+    }
+```
+  - This specifies the pool that is used for distributing IPs
+  - `failover peer "failover-dhcp"` specifies the entry "failover-dhcp" as the partner for the server. 
+```
+failover peer "failover-dhcp" {
+  primary; 
+  address SADDRESS;
+  port 647;
+  peer address PADDRESS;
+  peer port 647;
+  max-response-delay 60;
+  max-unacked-updates 10;
+  mclt 3600;
+  split 128; 
+  load balance max seconds 3;
+}
+```
+  - `primary` specifies if it is primary or secondary. 
+  - The address line takes the address of the box it is on
+  - The peer address line has the address of the box that this is paired with for DHCP redundancy. 
+  - `split 128` determines the load splitting. 256 = 100% usage on one box. 128 is a 50% split.  
