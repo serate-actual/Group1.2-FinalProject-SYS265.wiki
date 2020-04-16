@@ -1,7 +1,5 @@
 | Requirement/POC  |Test   |Expected Results   |Actual Results   |Pass/fail   |
 |---|---|---|---|---|
-
-| 2 / David Serate | Turn off DHCP2 and ipconfig/release and /renew from W1. |  I should be able to ping dhcp2 and have no return. I should then ipconfig /release and ipconfig /renew | I should then have an IP address | [Expected]() | Pass |
-
-|   |   |   |   |   |
-|   |   |   |   |   |
+| 2 / David Serate | Turn off DHCP2 and ipconfig/release and /renew from W1. |  I should be able to ping dhcp2 and have no return. I should then ipconfig /release and ipconfig /renew | I should then have an IP address | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%202/2.png?raw=true) | Pass ||
+| 3a / David Serate | Use ansible to ping all your systems | I should be able to get a response from all systems except the Windows systems, which will give errors. | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/wiki/RVTM---Milestone-2---Requirement-3) | Pass |
+| 3b / David Serate | Use ansible win_ping module to ping the domain controllers | I should get a response from both domain controllers | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%202/3b.png?raw=true) | Pass |
