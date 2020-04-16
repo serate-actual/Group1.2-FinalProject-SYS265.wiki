@@ -14,3 +14,6 @@ Group 1.2
 * Milestone 2
   - [[RVTM - Milestone 2]]
   - [Video - Milestone 2]
+* Milestone 3 
+  - [[RVTM - Milestone 3]]
+  - [Video - Milestone 3] 
