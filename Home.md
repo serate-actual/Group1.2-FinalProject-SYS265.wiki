@@ -15,7 +15,7 @@ Group 1.2
   - [Video - Milestone 1](https://drive.google.com/open?id=1A6YJr7FQSKKSQoNql8VG-UrEYmyyEVWZ&usp=gmail)
 * Milestone 2
   - [[RVTM - Milestone 2]]
-  - [Video - Milestone 2]
+  - [Video - Milestone 2](https://drive.google.com/file/d/1UEgrM01VSMlhe3eV1hH4lBjLVJUhBQZ9/view?usp=sharing)
 * Milestone 3 
   - [[RVTM - Milestone 3]]
   - [Video - Milestone 3] 
