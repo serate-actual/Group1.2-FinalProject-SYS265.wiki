@@ -20,3 +20,6 @@ Group 1.2
 * Milestone 3 
   - [[RVTM - Milestone 3]]
   - [Video - Milestone 3] 
+
+## Troubleshooting/Quick Tips
+* [[Fixing sudo]]
