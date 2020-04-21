@@ -1,5 +1,7 @@
 | Requirement/POC  |Test   |Expected Results   |Actual Results   |Pass/fail   |
 |---|---|---|---|---|
+|6/Michael Verdi|sudo from docker g11adm and then run sudo ls|Expected|sudo works|Pass|
+|7/Michael Verdi|Visit the redmine service page from mgmt01|Expected|Redminw page opened|Pass|
 | 11 / David Serate | Running ranger --version on my ubuntu box | Ranger should return a version number | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%203/11.png?raw=true) | Pass |
 | 12 / David Serate | Running git --version | Git should return a version number | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%203/12.png?raw=true) | Pass |
 | 13 / David Serate | Run the command sudo grep Devin /etc/passwd | I should get a result with Devin as a line | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%203/13.png?raw=true) | Pass |
