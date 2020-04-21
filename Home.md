@@ -6,6 +6,7 @@ Group 1.2
 * [[Joining Util, DFS1, and DFS2 to Domain]] - 1
 * [[Redundant DHCP]] - 2
 * [[Ansible]] - 3, 4, 11, 12, 13, 14
+* [[Linux-admin group/Sudo availability]] - 6
 * [[Docker]] - 7
 
 
