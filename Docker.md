@@ -26,5 +26,6 @@ Then I installed Docker via the commands:
 For this I first made a directory called "APP" to store my docker file in. Then I wrote a file called docker-compose.yml.
 I then ran it with the command
 * docker-compose up -d
+[File Found Here](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/Docker_Files/docker-compose.yml_1)
 
 I then accessed the redmine system with the internet explorer application on mgmt01.
