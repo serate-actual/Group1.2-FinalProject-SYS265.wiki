@@ -6,3 +6,14 @@
   - Click on Computers
   - Right click on W1, click on Move, and move it to the new OU you just made
   - Do the same for W2
+
+# Using Group Policy Management Editor
+* Open Group Policy Management Editor
+* Create a new GPO
+  - Right click on your new OU
+  - Click on "Create a GPO in this domain, and Link it here"
+  - Name it "RDP"
+* Edit GPO to allow RDP between W1 and W2
+  - Right click on your new GPO
+  - Click on "Edit..."
+  - Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections
