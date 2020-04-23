@@ -7,7 +7,7 @@
   - Right click on W1, click on Move, and move it to the new OU you just made
   - Do the same for W2
 
-# Using Group Policy Management Editor
+# Group Policy Management Editor for RDP
 * Open Group Policy Management Editor
 * Create a new GPO
   - Right click on your new OU
@@ -17,3 +17,5 @@
   - Right click on your new GPO
   - Click on "Edit..."
   - Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections
+  - Right click on "Allow users to connect remotely by using Remote Desktop Services" and click Edit
+  - On the left hand side of the page click on Enabled and then press "Apply" and "OK".
