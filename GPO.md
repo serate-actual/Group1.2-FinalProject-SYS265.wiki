@@ -33,6 +33,19 @@
 * Move MGMT1 into the OU
   - Click on Computers
   - Right click on MGMT1, click on Move, and move it to the new OU you just made
-* Move "RDP Enabled" OU into "Corporate Wallpaper" OU> This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
+* Move "RDP Enabled" OU into "Corporate Wallpaper" OU. This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
   - Right click on "RDP Enabled OU"
   - Click on "Move" and move it into the "Corporate Wallpaper" OU
+* Open Group Policy Management Editor
+* Create a new GPO
+  - Right click on the "Corporate Wallpaper" OU
+  - Click on "Create a GPO in this domain, and Link it here"
+  - Name it "Corporate Wallpaper"
+* Edit GPO to apply the wallpaper
+  - Right click on your new GPO
+  - Click on "Edit..."
+  - Go to User Configuration -> Policies -> Administrative Templates -> Desktop -> Desktop
+  - Right click on Desktop Wallpaper and click on "Edit"
+  - On the bottom left, under wallpaper name, enter the path "\\dfs1\dfs1\Corporate.jpg".
+  - Press "Apply" then "OK"
+
