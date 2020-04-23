@@ -67,5 +67,5 @@
   - On the left hand side click "Enabled"
   - Change the location to "On the network" and the path to "\\dfs1\dfs1". The drive letter is up to you.
 
-## Group Policy Management Editor 
+## Group Policy Management Editor for Roaming Profiles
 
