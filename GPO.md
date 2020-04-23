@@ -1,4 +1,38 @@
-# Initial Firewall Configuration and Setup
+# Setting up a Distributed File System for Group Policy Use
+* Create Shared Folder on DFS1
+  - Open computer management
+  - Go to Action->Connect to another computer
+  - Enter dfs1
+  - Right click on shares and click on "New Share"
+  - Computer name should be DFS1
+  - Folder path should be C:\dfs1
+* Create Shared Folder on DFS2
+  - Open computer management
+  - Go to Action->Connect to another computer
+  - Enter dfs2
+  - Right click on shares and click on "New Share"
+  - Computer name should be DFS2
+  - Folder path should be C:\dfs2
+* Install DFS Management Tools feature on MGMT1
+* Add DFS Namespace and DFS Replication roles to MGMT1
+* Add DFS Replication server role to DFS1 and DFS2
+* Create a new DFS Namespace on MGMT1
+  - Right click on MGMT1 and click "DFS Management"
+  - Right click on "Namespaces" and select "New Namespace"
+  - Name it "dfsshare"
+  - Local path should be C:\DFSRoots\dfsshare
+  - All users should have read and write permissions
+
+* Create replicated Folder
+  - Right click on your new namespace
+  - Click on "New Folder" Name doesn't matter
+  - Add the 2 shares you made previously to the folder
+  - Create the replication group
+  - Replicated group name should be "yourdomain.local\dfsshare\whatever you named the folder"
+  -  Under Replication Eligibility make sure to add both DFS1 and DFS2 to the replication group
+  - Primary member should be DFS1
+
+## Firewall Configuration and Setup
 * Go to W1 and enter the command prompt
 * Allow port 3389 through the firewall to allow for RDP (This will be touched upon more later)
   - `netsh advfirewall firewall add rule name="Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport==3389`
@@ -68,4 +102,11 @@
   - Change the location to "On the network" and the path to "\\dfs1\dfs1". The drive letter is up to you.
 
 ## Group Policy Management Editor for Roaming Profiles
-
+* Create folder called "UsersProfiles" in the dfs1 network share
+* Go to Group Policy Management on MGMT1
+* Edit "Workstation Policy" To allow for roaming profiles
+  - Go to Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles
+  - Right click on "Set roaming profile path for all users logging onto this computer"
+  - On the left hand side click enabled
+  - The profile path should be \\dfs1\dfs1\UsersProfiles\%username%
+  - Press Apply then OK
