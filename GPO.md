@@ -35,7 +35,7 @@
 * Move MGMT1 into the OU
   - Click on Computers
   - Right click on MGMT1, click on Move, and move it to the new OU you just made
-* Move "RDP Enabled" OU into "Corporate Wallpaper" OU. This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
+* Move "Workstations" OU into "Corporate Wallpaper" OU. This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
   - Right click on "Workstations" OU
   - Click on "Move" and move it into the "Corporate Wallpaper" OU
 * Open Group Policy Management Editor
