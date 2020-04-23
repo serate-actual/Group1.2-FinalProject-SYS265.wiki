@@ -6,7 +6,7 @@
 
 ## Creating OU's
 * Go to Active Directory Users and Computers on MGMT1
-* Create a new OU called "RDP Enabled"
+* Create a new OU called "Workstations"
   - Action -> New -> Organizational Unit
 * Move W1 and W2 into the OU
   - Click on Computers
@@ -18,7 +18,7 @@
 * Create a new GPO
   - Right click on your new OU
   - Click on "Create a GPO in this domain, and Link it here"
-  - Name it "RDP"
+  - Name it "Workstation Policy"
 * Edit GPO to allow RDP between W1 and W2
   - Right click on your new GPO
   - Click on "Edit..."
@@ -36,7 +36,7 @@
   - Click on Computers
   - Right click on MGMT1, click on Move, and move it to the new OU you just made
 * Move "RDP Enabled" OU into "Corporate Wallpaper" OU. This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
-  - Right click on "RDP Enabled" OU
+  - Right click on "Workstations" OU
   - Click on "Move" and move it into the "Corporate Wallpaper" OU
 * Open Group Policy Management Editor
 * Create a new GPO
@@ -56,3 +56,16 @@
   - On the left hand side click "Enabled" and make sure the mode is Replace and not Merge
   - Click on "Apply" then "OK"
 * Go to the command prompt on MGMT1, W1, and W2 and run the command "gpupdate /force". Then reboot them
+
+## Group Policy Management Editor for setting user home directories
+* Open Group Policy Management Editor
+* Edit GPO to move home directory to DFS share
+  - Right click on Workstation Policy
+  - Click on "Edit..."
+  - Go to Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles
+  - Right click on "Set user home folder" and click on "Edit"
+  - On the left hand side click "Enabled"
+  - Change the location to "On the network" and the path to "\\dfs1\dfs1". The drive letter is up to you.
+
+## Group Policy Management Editor 
+
