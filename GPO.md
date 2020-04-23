@@ -25,6 +25,7 @@
   - Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections
   - Right click on "Allow users to connect remotely by using Remote Desktop Services" and click Edit
   - On the left hand side of the page click on Enabled and then press "Apply" and "OK".
+* Go to the command prompt on W1 and W2 and run the command "gpupdate /force". Then reboot them
 
 ## Group Policy Management Editor for Corporate Wallpaper
 * Download a background off of the internet and name it "Corporate.jpg". Save it to your file share. In this case, we will save it in "//dfs1/dfs1".
@@ -49,3 +50,9 @@
   - Right click on Desktop Wallpaper and click on "Edit"
   - On the bottom left, under wallpaper name, enter the path "\\dfs1\dfs1\Corporate.jpg".
   - Press "Apply" then "OK"
+* Since this normally will only apply to users we specify, we need to enable GPO Loopback Processing so it will apply to computers that we specify instead.
+  - Go to Computer Configuration -> Policies > Administrative Templates > System > Group Policy
+  - Right click on "Configure user Group Policy loopback processing mode" and click "Edit"
+  - On the left hand side click "Enabled" and make sure the mode is Replace and not Merge
+  - Click on "Apply" then "OK"
+* Go to the command prompt on MGMT1, W1, and W2 and run the command "gpupdate /force". Then reboot them
