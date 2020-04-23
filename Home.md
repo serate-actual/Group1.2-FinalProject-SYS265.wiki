@@ -8,6 +8,7 @@ Group 1.2
 * [[Ansible]] - 3, 4, 11, 12, 13, 14
 * [[Linux-admin group/Sudo availability]] - 6
 * [[Docker]] - 7
+* [[GPO]] - 8, 9, 10
 
 
 ## Milestones
