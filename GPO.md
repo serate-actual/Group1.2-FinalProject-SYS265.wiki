@@ -2,6 +2,7 @@
 * Go to W1 and enter the command prompt
 * Allow port 3389 through the firewall to allow for RDP (This will be touched upon more later)
   - `netsh advfirewall firewall add rule name="Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport==3389`
+* Do the same thing on W2
 * Go to Active Directory Users and Computers on MGMT1
 * Create a new OU called "RDP Enabled"
   - Action -> New -> Organizational Unit
