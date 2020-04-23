@@ -25,3 +25,14 @@
   - Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections
   - Right click on "Allow users to connect remotely by using Remote Desktop Services" and click Edit
   - On the left hand side of the page click on Enabled and then press "Apply" and "OK".
+
+## Group Policy Management Editor for Corporate Wallpaper
+* Go to Active Directory Users and Computers on MGMT1
+* Create a new OU called "Corporate Wallpaper"
+  - Action -> New -> Organizational Unit
+* Move MGMT1 into the OU
+  - Click on Computers
+  - Right click on MGMT1, click on Move, and move it to the new OU you just made
+* Move "RDP Enabled" OU into "Corporate Wallpaper" OU> This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
+  - Right click on "RDP Enabled OU"
+  - Click on "Move" and move it into the "Corporate Wallpaper" OU
