@@ -27,6 +27,7 @@
   - On the left hand side of the page click on Enabled and then press "Apply" and "OK".
 
 ## Group Policy Management Editor for Corporate Wallpaper
+* Download a background off of the internet and name it "Corporate.jpg". Save it to your file share. In this case, we will save it in "//dfs1/dfs1".
 * Go to Active Directory Users and Computers on MGMT1
 * Create a new OU called "Corporate Wallpaper"
   - Action -> New -> Organizational Unit
@@ -34,7 +35,7 @@
   - Click on Computers
   - Right click on MGMT1, click on Move, and move it to the new OU you just made
 * Move "RDP Enabled" OU into "Corporate Wallpaper" OU. This allows the Corporate wallpaper to be applied to MGMT1, W1, and W2, but prevents MGMT1 from having RDP enabled.
-  - Right click on "RDP Enabled OU"
+  - Right click on "RDP Enabled" OU
   - Click on "Move" and move it into the "Corporate Wallpaper" OU
 * Open Group Policy Management Editor
 * Create a new GPO
@@ -48,4 +49,3 @@
   - Right click on Desktop Wallpaper and click on "Edit"
   - On the bottom left, under wallpaper name, enter the path "\\dfs1\dfs1\Corporate.jpg".
   - Press "Apply" then "OK"
-
