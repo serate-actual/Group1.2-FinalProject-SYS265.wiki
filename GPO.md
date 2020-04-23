@@ -13,7 +13,7 @@
   - Right click on W1, click on Move, and move it to the new OU you just made
   - Do the same for W2
 
-# Group Policy Management Editor for RDP
+## Group Policy Management Editor for RDP
 * Open Group Policy Management Editor
 * Create a new GPO
   - Right click on your new OU
