@@ -17,7 +17,7 @@ Create a group called linux_admins on windows AD. Most of the work for this will
 * Add a user to the linux_admins group
   - `Add-ADGroupMember -Identity "GroupNAME" -Member USERNAME`
   - The g11adm@group11.local account was used for this
-# Getting docker ready
+## Getting docker ready
 * On the docker box, install the necessary packages as sudo 
   - `sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit`
 * Search for domains
