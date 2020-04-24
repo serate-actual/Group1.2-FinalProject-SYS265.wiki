@@ -1,7 +1,7 @@
 # Summary
 Setup docker with Redmine. Redmine is a project management software.
 
-# Networking:
+## Networking
 * Set the hostname of the box
   - `sudo hostnamectl set-hostname [name] `
   - `sudo vi /etc/cloud/cloud.cfg` 
@@ -13,7 +13,7 @@ Setup docker with Redmine. Redmine is a project management software.
   - DNS Servers: 10.0.5.5, 10.0.5.6
   - Search Domain: group11.local
 
-# Installing Docker
+## Installing Docker
 * Install the apt-transport-https, ca-certificates, curl, and software-properties-common packages
   - `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
 * Add the docker keys to apt
@@ -30,7 +30,7 @@ Setup docker with Redmine. Redmine is a project management software.
   - `sudo apt install docker-compose`
   - `sudo docker-compose up`
   - `sudo dockerd`
-# Installing Redmine
+## Installing Redmine
 * Create a directory called APP
 * Pull down [docker-compose.yml](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/Docker_Files/docker-compose.yml_1)
   - `wget https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/Docker_Files/docker-compose.yml_1`
