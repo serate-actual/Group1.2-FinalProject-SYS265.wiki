@@ -1,37 +1,24 @@
-# Environment
-
-This mostly took place on the mgmt01 box running windows server gui 2019 and the docker box running Ubuntu.
-## Docker configs:
-Hostname: Docker
-
-IP: 10.0.5.50/24
-
-DNS Servers: 10.0.5.5, 10.0.5.6
-
-Search Domain: group11.local
-
-## Mgmt01 Configs
-
-Hostname: MGMT01
-
-IP: 10.0.5.10
-
-
-# Create the group
-
-On mgmt1 open powershell and type in the command
-
-New-ADGroup -Name "linux_admins" -GroupCategory Security -GroupScope Global
-
-then
-
-Add-ADGroupMember -Identity "GroupNAME" -Member USERNAME
-(here I used g11adm account to test it)
-
-afterwards I went over to the Docker box
-
+# Summary
+Create a group called linux_admins on windows AD. Most of the work for this will be done on the mgmt01 domain management box and the docker box. 
+## Network configuration on docker
+* Make sure docker has matching network configuration
+  - Hostname: Docker
+  - IP: 10.0.5.50/24
+  - DNS Servers: 10.0.5.5, 10.0.5.6
+  - Search Domain: group11.local
+## Network configuration on mgmt01
+* Make sure mgmt01 has matching network configuration
+  - Hostname: MGMT01
+  - IP: 10.0.5.10/24
+## Create the group
+* Open Powershell
+* Create a new group called linux_admins
+  - `New-ADGroup -Name "linux_admins" -GroupCategory Security -GroupScope Global`
+* Add a user to the linux_admins group
+  - `Add-ADGroupMember -Identity "GroupNAME" -Member USERNAME`
+  - The g11adm@group11.local account was used for this
 # Getting docker ready
-
+* On the docker box, install the necessary pack
 load up the docker box
 
 then as a sudo user install the necessary packages via the command
