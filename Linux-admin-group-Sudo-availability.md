@@ -18,61 +18,32 @@ Create a group called linux_admins on windows AD. Most of the work for this will
   - `Add-ADGroupMember -Identity "GroupNAME" -Member USERNAME`
   - The g11adm@group11.local account was used for this
 # Getting docker ready
-* On the docker box, install the necessary pack
-load up the docker box
-
-then as a sudo user install the necessary packages via the command
-
-**sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit**
-
-Next run the command to ensure everything was installed correctly
-
-**sudo realm discover [domain]**
-
-Next use the command as follows to actually officially join the domain
-
-**sudo realm join -U [domain admin] [domain]**
-
-Next I ran the following to enable home directory creation:
-
-**sudo bash -c "cat > /usr/share/pam-configs/mkhomedir" <<EOF**
-
-**Name: activate mkhomedir**
-
-**Default: yes**
-
-**Priority: 900**
-
-**Session-Type: Additional**
-
-**Session:**
-
-**required                        pam_mkhomedir.so umask=0022 skel=/etc/skel**
-
-**EOF**
-
-then with the following command I activate the domain join and have to ensure that activate make homedir is enabled 
-
-**sudo pam auth-update**
-
-Then restart sssd service
-
-**sudo systemctl restart sssd**
-
-then run the command 
-
-**id user@group11.local**
-
-# Enable the linux admin group sudo permissions
-
-run the following command as root
-
-**visudo**
-
-add the following line
-
-**%linux_admins@group11.local ALL=(ALL) ALL**
-
-Save and Exit
-
-You can now sudo as your domain users in Linux_admins group!
+* On the docker box, install the necessary packages as sudo 
+  - `sudo apt -y install realmd libnss-sss libpam-sss sssd sssd-tools adcli samba-common-bin oddjob oddjob-mkhomedir packagekit`
+* Search for domains
+  - `sudo realm discover [domain]`
+  - If the correct packages are not installed, this will throw errors
+* Join the domain
+  - `sudo realm join -U [domain admin] [domain]`
+* Enable home directory creation
+  ```sudo bash -c "cat > /usr/share/pam-configs/mkhomedir" <<EOF
+Name: activate mkhomedir
+Default: yes
+Priority: 900
+Session-Type: Additional
+Session:
+required                        pam_mkhomedir.so umask=0022 skel=/etc/skel
+EOF
+```
+* Activate the PAM authorization 
+  - `sudo pam auth-update`
+* Restart sssd service
+  - `sudo systemctl restart sssd`
+  - `id user@group11.local`
+## Enable sudo permissions for the linux_admin group
+* Edit the sudoers file
+  - `visudo`
+* Add the following line
+  - `%linux_admins@group11.local ALL=(ALL) ALL`
+* Save and exit the file
+* Use the su command to test sudo functionality in your new account. 
