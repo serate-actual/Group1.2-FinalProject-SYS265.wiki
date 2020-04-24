@@ -1,5 +1,5 @@
 We setup docker with the application Redmine which is a project management software.
-I configured the docker box with the following cofnigurations:
+I configured the docker box with the following configurations:
 * Hostname: Docker
 * IP: 10.0.5.50/24
 * DNS Servers: 10.0.5.5, 10.0.5.6
