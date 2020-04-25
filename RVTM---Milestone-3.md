@@ -1,7 +1,7 @@
 | Requirement/POC  |Test   |Expected Results   |Actual Results   |Pass/fail   |
 |---|---|---|---|---|
 |6/Michael Verdi|sudo from docker g11adm and then run sudo ls|Expected|sudo works|Pass|
-|7/Michael Verdi|Visit the redmine service page from mgmt01|Expected|Redminw page opened|Pass|
+|7/Michael Verdi|Visit the redmine service page from mgmt01|Expected|Redmine page opened|Pass|
 |8/Lucas Kaine|RDP from workstation 1 and vice versa|Successfully RDP|TBD|TBD|
 |9/Lucas Kaine|Try and change wallpaper|Tells me it isn't allowed|TBD|TBD|
 |10/Lucas Kaine|Check and see if home directory is there and that profiles are roaming|Users have access to home directory and their profiles are roaming|[Expected](https://user-images.githubusercontent.com/54637271/80155509-d646c080-858f-11ea-8850-f14862c634ef.JPG)|Pass|
