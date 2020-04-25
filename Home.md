@@ -21,6 +21,10 @@ Group 1.2
 * Milestone 3 
   - [[RVTM - Milestone 3]]
   - [Video - Milestone 3](https://drive.google.com/file/d/1EPSAWiA8LT6eJ9im7XHg4DRfhElgfH0b/view) 
-
+* Full RVTMs
+  - [[RVTM]]
+  - [Video - Milestone 1](https://drive.google.com/open?id=1A6YJr7FQSKKSQoNql8VG-UrEYmyyEVWZ&usp=gmail)
+  - [Video - Milestone 2](https://drive.google.com/file/d/1UEgrM01VSMlhe3eV1hH4lBjLVJUhBQZ9/view?usp=sharing)
+  - [Video - Milestone 3](https://drive.google.com/file/d/1EPSAWiA8LT6eJ9im7XHg4DRfhElgfH0b/view) 
 ## Troubleshooting/Quick Tips
 * [[Fixing sudo]]
