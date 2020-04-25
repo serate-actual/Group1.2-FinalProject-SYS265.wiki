@@ -1,6 +1,6 @@
 | Requirement/POC  |Test   |Expected Results   |Actual Results   |Pass/fail   |
 |---|---|---|---|---|
-|6/Michael Verdi|sudo from docker g11adm and then run sudo ls|Expected|sudo works|Pass|
+|6/Michael Verdi|sudo from docker g11adm and then run `sudo ls`|Expected|sudo works|Pass|
 |7/Michael Verdi|Visit the redmine service page from mgmt01|Expected|Redmine page opened|Pass|
 |8/Lucas Kaine|RDP from workstation 1 and vice versa|Successfully RDP|TBD|TBD|
 |9/Lucas Kaine|Try and change wallpaper|Tells me it isn't allowed|TBD|TBD|
