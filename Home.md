@@ -1,8 +1,8 @@
 # Summary
 Group 1.2
-Michael Verdi
-Lucas Kaine
-David Serate
+* Michael Verdi
+* Lucas Kaine
+* David Serate
 ## Build Instructions
 * [[Redundant ADDS]] - 1
 * [[Joining Util, DFS1, and DFS2 to Domain]] - 1
