@@ -6,9 +6,9 @@
 | 3a / David Serate | Use ansible to ping all your systems | I should be able to get a response from all systems except the Windows systems, which will give errors. | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/wiki/RVTM---Milestone-2---Requirement-3) | Pass |
 | 3b / David Serate | Use ansible win_ping module to ping the domain controllers | I should get a response from both domain controllers | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%202/3b.png?raw=true) | Pass |
 | 4 / David Serate | Visit util box to demonstrate nginx setup | I should be able to curl the util box and get a default NGINX config page. | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%202/4.png?raw=true) | Pass |
-|6/Michael Verdi|sudo from docker g11adm and then run `sudo ls`|Expected|sudo works|Pass|
-|7/Michael Verdi|Visit the redmine service page from mgmt01|Expected|Redmine page opened|Pass|
-|8/Lucas Kaine|RDP from workstation 1 and vice versa|Successfully RDP|TBD|TBD|
+|6/Michael Verdi|sudo from docker g11adm and then run `sudo ls`|Sudo works|Expected|Pass|
+|7/Michael Verdi|Visit the redmine service page from mgmt01|Redmine page opened|Expected|Pass|
+|8/Lucas Kaine|RDP from workstation 1 and vice versa|Successfully RDP|[Expected](https://user-images.githubusercontent.com/54637271/80321040-08eaf600-87e8-11ea-9251-33770ee72455.JPG)|Pass|
 |9/Lucas Kaine|Try and change wallpaper|Tells me it isn't allowed|[Expected](https://user-images.githubusercontent.com/54637271/80320980-b4e01180-87e7-11ea-9886-55041323e2ce.JPG)|Pass|
 |10/Lucas Kaine|Check and see if home directory is there and that profiles are roaming|Users have access to home directory and their profiles are roaming|[Expected](https://user-images.githubusercontent.com/54637271/80155509-d646c080-858f-11ea-8850-f14862c634ef.JPG)|Pass|
 | 11 / David Serate | Running ranger --version on my ubuntu box | Ranger should return a version number | [Expected](https://github.com/SirSertile/Group1.2-FinalProject-SYS265/blob/master/images/milestone%203/11.png?raw=true) | Pass |
